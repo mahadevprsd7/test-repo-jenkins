@@ -7,6 +7,8 @@ pipeline {
                 bat '''
                 git init
                 git add .
+                git config --global user.email "mahadevprsd7@gmail.com"
+                git config --global user.name "mahadevprsd7"
                 git commit -m "First Commit"
                 git push origin master
                 echo Done
